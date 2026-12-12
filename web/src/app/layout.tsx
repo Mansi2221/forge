@@ -17,6 +17,20 @@ export const metadata: Metadata = {
   title: "Forge — AI Agent Evaluation & Orchestration",
   description:
     "Production-ready multi-agent workflows, RAG pipelines, LLM evaluation, and guardrails in one platform.",
+  metadataBase: new URL("https://web-lyart-gamma-37.vercel.app"),
+  openGraph: {
+    title: "Forge — AI Agent Evaluation & Orchestration",
+    description:
+      "Multi-agent workflows, RAG pipelines, LLM evaluation, and guardrails in one platform.",
+    type: "website",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Forge — AI Agent Evaluation & Orchestration",
+    description:
+      "Multi-agent workflows, RAG pipelines, LLM evaluation, and guardrails.",
+  },
 };
 
 const navLinks = [
